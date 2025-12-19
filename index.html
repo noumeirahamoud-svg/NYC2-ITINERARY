@@ -14,21 +14,10 @@
       .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
       body { font-family: 'Inter', sans-serif; }
     </style>
-  <script type="importmap">
-{
-  "imports": {
-    "react": "https://esm.sh/react@^19.2.3",
-    "react/": "https://esm.sh/react@^19.2.3/",
-    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
-    "@google/genai": "https://esm.sh/@google/genai@^1.34.0",
-    "vite": "https://esm.sh/vite@^7.3.0",
-    "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@^5.1.2"
-  }
-}
-</script>
-</head>
+  </head>
   <body class="bg-white text-zinc-900">
     <div id="root"></div>
-    <script type="module" src="/src/index.tsx"></script>
+    <!-- CHECK: If your file is named index.tsx, change 'main.tsx' to 'index.tsx' below -->
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
